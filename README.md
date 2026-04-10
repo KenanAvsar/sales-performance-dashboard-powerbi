@@ -68,3 +68,5 @@ This project is part of my journey transitioning into **Data Analytics**, where 
 
 Feel free to connect with me on LinkedIn and share your feedback!
 
+⭐ If you find this project useful, feel free to give it a star!
+
